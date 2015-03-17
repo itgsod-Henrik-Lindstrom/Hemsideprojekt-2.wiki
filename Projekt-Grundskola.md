@@ -1,0 +1,13 @@
+# Planering
+
+### Kundbeskrivning
+ Kunden är en grundskola där funktionerna som behövs är schema, lunchschema, en sida för kontaktinformation o.s.v.
+
+ 
+### Målgrupp, Personas och Scenarios
+De som kommer att använda sidan är elever, skolpersonal och föräldrar. Det som alla har gemensamt är att de har behov av en sida där de kan kolla vad det blir för lunch, hur man kontaktar till exempel lärare och där de kan se annan viktig information.
+
+#### Scenario och persona 
+Låt oss säga att Calle är sjuk och hans föräldrar behöver kontaktinformation för att sjukanmäla honom och då skulle det vara väldigt smidigt med att bara gå in på hemsidan och kolla hur man gör eller vad man gör.
+
+Eller är
